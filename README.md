@@ -38,7 +38,6 @@ Managed browsers that an agent or script drives over CDP, Playwright, Puppeteer 
 - [Hyperbrowser](https://www.hyperbrowser.ai) - Cloud browsers with session APIs, scraping endpoints and hosted agents (Browser Use, Claude and OpenAI computer use). `hosted` `free-tier`
 - [Kernel](https://www.kernel.sh) - Browsers-as-a-service with fast cold starts, persistent profiles, live view and replays; the browser images are open source. [![GitHub stars](https://img.shields.io/github/stars/kernel/kernel-images?style=flat-square&label=%E2%98%85&color=555)](https://github.com/kernel/kernel-images) `hosted` `open-source` `free-tier` `Apache-2.0`
 - [Anchor Browser](https://anchorbrowser.io) - Cloud browsers for agentic workflows with authenticated profiles, live view and a task API. `hosted` `free-tier`
-- [Airtop](https://www.airtop.ai) - Cloud browsers controlled with natural-language prompts, with profile persistence and live view for human takeover. `hosted` `free-tier`
 - [Browserless](https://www.browserless.io) - Headless Chrome, Firefox and WebKit in Docker or as a hosted service, with REST APIs and BrowserQL. [![GitHub stars](https://img.shields.io/github/stars/browserless/browserless?style=flat-square&label=%E2%98%85&color=555)](https://github.com/browserless/browserless) `hosted` `self-hosted` `source-available` `free-tier` `SSPL-1.0`
 - [Browser Use Cloud](https://cloud.browser-use.com) - Hosted browsers and agent runs from the Browser Use team, with an API, live preview and saved profiles. `hosted` `free-tier`
 - [Notte](https://www.notte.cc) - Cloud browser sessions, hosted agents, credential vaults and agent identities, with a source-available framework. [![GitHub stars](https://img.shields.io/github/stars/nottelabs/notte?style=flat-square&label=%E2%98%85&color=555)](https://github.com/nottelabs/notte) `hosted` `source-available` `free-tier` `SSPL-1.0`
@@ -190,7 +189,7 @@ Watch a run, approve a risky step, or take the wheel.
 
 See what the agent saw and did, step by step.
 
-- [rrweb](https://www.rrweb.io) - Records DOM mutations and replays web sessions as a lightweight, inspectable stream. [![GitHub stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=flat-square&label=%E2%98%85&color=555)](https://github.com/rrweb-io/rrweb) `open-source` `MIT`
+- [rrweb](https://rrweb.com) - Records DOM mutations and replays web sessions as a lightweight, inspectable stream. [![GitHub stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=flat-square&label=%E2%98%85&color=555)](https://github.com/rrweb-io/rrweb) `open-source` `MIT`
 - [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) - Timeline of actions, DOM snapshots, network and console for a Playwright run. `open-source`
 - [Chrome DevTools Recorder](https://developer.chrome.com/docs/devtools/recorder) - Records, replays and exports user flows from DevTools to Puppeteer scripts.
 - [Puppeteer Replay](https://github.com/puppeteer/replay) - Library that replays and converts Chrome DevTools Recorder flows. [![GitHub stars](https://img.shields.io/github/stars/puppeteer/replay?style=flat-square&label=%E2%98%85&color=555)](https://github.com/puppeteer/replay) `open-source` `Apache-2.0`
