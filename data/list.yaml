@@ -334,6 +334,12 @@ sections:
         url: https://github.com/browserbase/skills
         repo: browserbase/skills
         desc: Agent skills that give coding agents web access through Browserbase.
+      - name: Oya Browser
+        url: https://oyabrowser.com
+        repo: oya-browser/oya-browser
+        license: NOASSERTION
+        desc: HIPAA-compliant browser for AI agents with record-and-replay as Playwright code; works with Claude Code, Codex, Cursor via MCP.
+        tags: [open-source, hosted, self-hosted]
 
   - title: Computer-use models and APIs
     intro: Models that read screenshots and emit clicks and keystrokes.

@@ -4,7 +4,7 @@
 
 > A curated list of browsers, browser infrastructure, frameworks, benchmarks and research for AI agents that use the web.
 
-AI browser agents read web pages and act in a real browser: they click, type, sign in and finish tasks. This list covers the whole stack behind them: browsers for AI agents (cloud and headless browsers built for LLM agents), browser agent frameworks, MCP servers, computer-use models, consumer agentic browsers, auth and session persistence, human-in-the-loop controls, observability, benchmarks, protocols and papers. 168 entries, each checked by hand and link-checked weekly.
+AI browser agents read web pages and act in a real browser: they click, type, sign in and finish tasks. This list covers the whole stack behind them: browsers for AI agents (cloud and headless browsers built for LLM agents), browser agent frameworks, MCP servers, computer-use models, consumer agentic browsers, auth and session persistence, human-in-the-loop controls, observability, benchmarks, protocols and papers. 169 entries, each checked by hand and link-checked weekly.
 
 Maintained by the team behind [Ethos](https://ethos-browser.com). For an overview of how these categories fit together, see [The browser agent stack: what 160+ tools actually cover](https://ethos-browser.com/blog/mapping-the-browser-agent-stack). Corrections and additions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -38,6 +38,7 @@ Managed browsers that an agent or script drives over CDP, Playwright, Puppeteer 
 - [Hyperbrowser](https://www.hyperbrowser.ai) - Cloud browsers with session APIs, scraping endpoints and hosted agents (Browser Use, Claude and OpenAI computer use). `hosted` `free-tier`
 - [Kernel](https://www.kernel.sh) - Browsers-as-a-service with fast cold starts, persistent profiles, live view and replays; the browser images are open source. [![GitHub stars](https://img.shields.io/github/stars/kernel/kernel-images?style=flat-square&label=%E2%98%85&color=555)](https://github.com/kernel/kernel-images) `hosted` `open-source` `free-tier` `Apache-2.0`
 - [Anchor Browser](https://anchorbrowser.io) - Cloud browsers for agentic workflows with authenticated profiles, live view and a task API. `hosted` `free-tier`
+- [Airtop](https://www.airtop.ai) - Cloud browsers controlled with natural-language prompts, with profile persistence and live view for human takeover. `hosted` `free-tier`
 - [Browserless](https://www.browserless.io) - Headless Chrome, Firefox and WebKit in Docker or as a hosted service, with REST APIs and BrowserQL. [![GitHub stars](https://img.shields.io/github/stars/browserless/browserless?style=flat-square&label=%E2%98%85&color=555)](https://github.com/browserless/browserless) `hosted` `self-hosted` `source-available` `free-tier` `SSPL-1.0`
 - [Browser Use Cloud](https://cloud.browser-use.com) - Hosted browsers and agent runs from the Browser Use team, with an API, live preview and saved profiles. `hosted` `free-tier`
 - [Notte](https://www.notte.cc) - Cloud browser sessions, hosted agents, credential vaults and agent identities, with a source-available framework. [![GitHub stars](https://img.shields.io/github/stars/nottelabs/notte?style=flat-square&label=%E2%98%85&color=555)](https://github.com/nottelabs/notte) `hosted` `source-available` `free-tier` `SSPL-1.0`
@@ -107,6 +108,7 @@ Give coding agents and chat clients a browser as a tool.
 - [BrowserSkill](https://github.com/Tencent/BrowserSkill) - CLI and extension that let agents use your signed-in browser in background tabs. [![GitHub stars](https://img.shields.io/github/stars/Tencent/BrowserSkill?style=flat-square&label=%E2%98%85&color=555)](https://github.com/Tencent/BrowserSkill) `open-source` `MIT`
 - [mcp-browser-use](https://github.com/Saik0s/mcp-browser-use) - MCP server that runs Browser Use agents and deep-research tasks. [![GitHub stars](https://img.shields.io/github/stars/Saik0s/mcp-browser-use?style=flat-square&label=%E2%98%85&color=555)](https://github.com/Saik0s/mcp-browser-use) `open-source` `MIT`
 - [Browserbase Skills](https://github.com/browserbase/skills) - Agent skills that give coding agents web access through Browserbase. [![GitHub stars](https://img.shields.io/github/stars/browserbase/skills?style=flat-square&label=%E2%98%85&color=555)](https://github.com/browserbase/skills)
+- [Oya Browser](https://oyabrowser.com) - HIPAA-compliant browser for AI agents with record-and-replay as Playwright code; works with Claude Code, Codex, Cursor via MCP. [![GitHub stars](https://img.shields.io/github/stars/oya-browser/oya-browser?style=flat-square&label=%E2%98%85&color=555)](https://github.com/oya-browser/oya-browser) `open-source` `hosted` `self-hosted` `NOASSERTION`
 
 **[⬆ back to top](#contents)**
 
@@ -189,7 +191,7 @@ Watch a run, approve a risky step, or take the wheel.
 
 See what the agent saw and did, step by step.
 
-- [rrweb](https://rrweb.com) - Records DOM mutations and replays web sessions as a lightweight, inspectable stream. [![GitHub stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=flat-square&label=%E2%98%85&color=555)](https://github.com/rrweb-io/rrweb) `open-source` `MIT`
+- [rrweb](https://www.rrweb.io) - Records DOM mutations and replays web sessions as a lightweight, inspectable stream. [![GitHub stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=flat-square&label=%E2%98%85&color=555)](https://github.com/rrweb-io/rrweb) `open-source` `MIT`
 - [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) - Timeline of actions, DOM snapshots, network and console for a Playwright run. `open-source`
 - [Chrome DevTools Recorder](https://developer.chrome.com/docs/devtools/recorder) - Records, replays and exports user flows from DevTools to Puppeteer scripts.
 - [Puppeteer Replay](https://github.com/puppeteer/replay) - Library that replays and converts Chrome DevTools Recorder flows. [![GitHub stars](https://img.shields.io/github/stars/puppeteer/replay?style=flat-square&label=%E2%98%85&color=555)](https://github.com/puppeteer/replay) `open-source` `Apache-2.0`
